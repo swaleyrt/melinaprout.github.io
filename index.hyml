@@ -1,0 +1,140 @@
+```html
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Résumé complet de Manon Lescaut - Abbé Prévost (Édition Classico Lycée)</title>
+    <style>
+        body {
+            background-color: black;
+            color: white;
+            font-family: Arial, sans-serif;
+            padding: 20px;
+            line-height: 1.6;
+        }
+        h1, h2, h3 {
+            color: white;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+        th, td {
+            border: 1px solid white;
+            padding: 10px;
+            text-align: left;
+        }
+        th {
+            background-color: #333;
+        }
+    </style>
+</head>
+<body>
+    <h1>Résumé complet de Manon Lescaut - Abbé Prévost (Édition Classico Lycée)</h1>
+    
+    <h2>1. Présentation de l'auteur et du livre</h2>
+    <p>- <strong>Auteur</strong> : Antoine François Prévost d'Exiles (1697-1763), connu sous le nom d'Abbé Prévost. C'était un écrivain, journaliste et traducteur français du XVIIIe siècle. Issu d'une famille bourgeoise, il entre chez les jésuites, devient prêtre bénédictin, mais mène une vie tumultueuse marquée par des voyages, des scandales (comme une fuite en Angleterre pour éviter la prison) et des écrits variés. Il est influencé par le classicisme et les Lumières, et traduit des œuvres anglaises (comme celles de Richardson). Prévost est un pionnier du roman moderne, explorant les passions humaines avec réalisme et psychologie. Il a écrit plus de 200 volumes, mais <em>Manon Lescaut</em> est son œuvre la plus célèbre.</p>
+    <p>- <strong>Le livre</strong> : Publié en 1731 comme le tome VII des <em>Mémoires et aventures d'un homme de qualité qui s'est retiré du monde</em>, c'est un roman mémoires (récit à la première personne). Il a été révisé en 1753 par l'auteur, avec des corrections et l'ajout d'un épisode (celui du Prince italien). Le roman a connu un succès immédiat mais controversé : censuré pour immoralité (il dépeint la prostitution et la passion destructrice), il est devenu un classique du roman d'amour tragique. Il inspire opéras (comme ceux de Massenet et Puccini), films et ballets. L'édition de 1753 est la référence pour les versions modernes, y compris la Classico Lycée.</p>
+
+    <h2>2. Contexte historique et littéraire</h2>
+    <p>- <strong>Contexte historique</strong> : L'action se déroule sous la Régence (1715-1723), après la mort de Louis XIV, une période de libéralisation morale et économique (avec la spéculation, comme le système de Law). La société est marquée par les inégalités sociales, la corruption, et l'exil forcé des "filles publiques" vers l'Amérique (Louisiane française). Prévost critique la rigidité des classes sociales et l'hypocrisie morale.</p>
+    <p>- <strong>Contexte littéraire</strong> : Au XVIIIe siècle, le roman évolue du baroque au réalisme. <em>Manon Lescaut</em> mélange genres : roman d'amour, tragédie classique (fatalité de la passion), roman picaresque (aventures errantes), et peinture sociale. Influencé par le classicisme (Racine, pour les conflits intérieurs) et les Lumières (critique de la société), il préfigure le romantisme avec ses héros marginaux et passions exacerbées. Il s'inscrit dans la vague des romans mémoires (comme <em>Les Mémoires de la vie de Henriette-Sylvie de Molière</em> de Mme de Villedieu).</p>
+
+    <h2>3. Résumé détaillé de l'intrigue</h2>
+    <p>Le roman est encadré par un narrateur extérieur (le marquis de Renoncour, qui rencontre Des Grieux deux fois : à Pacy et à Calais). Des Grieux raconte son histoire en deux parties, de manière rétrospective.</p>
+    
+    <h3>Première partie</h3>
+    <p>- Des Grieux, un jeune noble de 17 ans (chevalier, étudiant en théologie à Amiens), rencontre Manon Lescaut (18 ans, envoyée au couvent par ses parents) à une auberge. Coup de foudre immédiat : il l'aide à s'enfuir, abandonnant famille et études pour vivre avec elle à Paris.</p>
+    <p>- Ils mènent une vie luxueuse mais précaire. Manon, aimant le plaisir et l'argent, trompe Des Grieux avec un riche fermier général (M. de B...). Des Grieux, jaloux, la reconquiert, mais ils sont ruinés.</p>
+    <p>- Pour survivre, ils trichent au jeu et Manon se prostitue discrètement. Trahis par le frère de Manon (Lescaut, un garde du corps corrompu), ils sont arrêtés. Des Grieux s'évade, libère Manon de l'hôpital de la Salpêtrière (où elle est internée comme prostituée), et tue un garde dans la fuite.</p>
+    <p>- Ils se réfugient chez Tiberge (ami fidèle de Des Grieux), mais Manon reprend ses habitudes. Nouveau adultère avec G... M..., fils d'un puissant. Des Grieux, désespéré, entre au séminaire de Saint-Sulpice, mais Manon le reconquiert lors d'une visite passionnée.</p>
+    <p>- Fin de la partie : Ils fuient à Chaillot, mais ruinés à nouveau, Manon accepte un riche amant (le vieux M. de G... M...). Des Grieux, déguisé en frère de Manon, l'enlève lors d'un souper, mais ils sont dénoncés par le fils de G... M... et arrêtés.</p>
+    
+    <h3>Seconde partie</h3>
+    <p>- Des Grieux est emprisonné à Saint-Lazare, où son père le visite pour le raisonner. Il s'évade avec l'aide de Lescaut.</p>
+    <p>- Manon est déportée en Louisiane comme prostituée. Des Grieux la suit volontairement sur le bateau, se faisant passer pour son mari.</p>
+    <p>- En Amérique (Nouvelle-Orléans), ils vivent heureux un temps, mais Manon attire le neveu du gouverneur (Synnelet). Pour régulariser leur union, Des Grieux avoue tout au gouverneur, qui promet Manon à son neveu. Bataille : Des Grieux blesse Synnelet et fuit avec Manon dans le désert.</p>
+    <p>- Manon, épuisée, meurt dans les bras de Des Grieux après une déclaration d'amour éternel. Il l'enterre et rentre en France, brisé, pour se repentir.</p>
+    <p>- Cadre narratif : Renoncour conclut en soulignant la moralité de l'histoire (les dangers de la passion).</p>
+    <p>Le récit est truffé d'aventures : duels, tricheries, prisons, exils, avec un ton mêlant passion et regret.</p>
+
+    <h2>4. Personnages principaux</h2>
+    <p>Voici un tableau récapitulatif pour plus de clarté :</p>
+    <table>
+        <thead>
+            <tr>
+                <th>Personnage</th>
+                <th>Description</th>
+                <th>Rôle dans l'histoire</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Chevalier des Grieux</td>
+                <td>Narrateur, jeune noble idéaliste, intelligent mais faible face à la passion. Il passe de la vertu à la déchéance (tricherie, meurtre). Représente le conflit raison/passion.</td>
+                <td>Protagoniste, victime de l'amour fou.</td>
+            </tr>
+            <tr>
+                <td>Manon Lescaut</td>
+                <td>Belle, séduisante, volage, aimant le luxe. Ambiguë : manipulatrice ou victime de la société ? Elle évolue vers un amour sincère en Amérique.</td>
+                <td>Héroïne tragique, incarnation de la tentation et de la marginalité féminine.</td>
+            </tr>
+            <tr>
+                <td>Tiberge</td>
+                <td>Ami loyal, prêtre, voix de la raison et de la morale. Tente de sauver Des Grieux.</td>
+                <td>Contrepoint moral, symbolise la vertu.</td>
+            </tr>
+            <tr>
+                <td>Lescaut (frère de Manon)</td>
+                <td>Soldat corrompu, cynique, initie Des Grieux à la tricherie.</td>
+                <td>Catalyseur de la déchéance, représente la société basse.</td>
+            </tr>
+            <tr>
+                <td>Marquis de Renoncour</td>
+                <td>Narrateur cadre, homme de qualité retraité.</td>
+                <td>Donne une distance objective au récit.</td>
+            </tr>
+            <tr>
+                <td>Père de Des Grieux</td>
+                <td>Noble strict, tente de ramener son fils à la raison.</td>
+                <td>Symbole de l'ordre social et familial.</td>
+            </tr>
+            <tr>
+                <td>Autres (G... M..., Synnelet)</td>
+                <td>Riches rivaux, incarnent la corruption et le pouvoir.</td>
+                <td>Antagonistes, obstacles à l'amour.</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <h2>5. Thèmes principaux</h2>
+    <p>- <strong>Passion vs. raison</strong> : L'amour destructeur domine la raison, menant à la ruine (influence racinienne).</p>
+    <p>- <strong>Marginalité et romanesque</strong> : Personnages en marge (noble déchu, courtisane) vivent des aventures palpitantes, mais payent cher leur liberté (parcours BAC).</p>
+    <p>- <strong>Critique sociale</strong> : Hypocrisie des classes (riches corrompus, pauvres exploités), condition des femmes, exil colonial.</p>
+    <p>- <strong>Morale ambiguë</strong> : Le roman mélange vice et vertu ; Prévost défend son œuvre comme une leçon morale (dans l'"Avis de l'auteur").</p>
+    <p>- <strong>Fatalité et tragique</strong> : La passion est inévitable, comme une tragédie antique.</p>
+    <p>- <strong>Autres</strong> : Argent, jalousie, repentir, exotisme (Amérique comme paradis perdu).</p>
+
+    <h2>6. Style littéraire</h2>
+    <p>- <strong>Narratif</strong> : Double narration (Renoncour + Des Grieux) pour crédibilité et distance. Récit à la première personne, introspectif, avec ellipses et suspense.</p>
+    <p>- <strong>Langue</strong> : Classique, élégante, avec dialogues vifs. Prévost use d'ironie et de psychologie fine (intérieur des personnages).</p>
+    <p>- <strong>Genres croisés</strong> : Roman d'analyse, picaresque, sentimental. Longueur concise (environ 200 pages de texte pur), rythme rapide.</p>
+    <p>- <strong>Innovations</strong> : Premier roman français à explorer la passion féminine sans jugement puritain ; précurseur du réalisme.</p>
+
+    <h2>7. Spécificités de l'édition Classico Lycée (Belin-Gallimard)</h2>
+    <p>Cette édition est adaptée aux programmes du BAC français (pour 2023, mais toujours d'actualité en 2026 avec des parcours similaires). Elle inclut le texte intégral de l'édition 1753 (corrigée par Prévost, avec gravures d'époque de Pasquier et Gravelot). Prix : environ 3 €. Format poche (12,4 x 17,6 cm).</p>
+    <p>- <strong>Structure globale</strong> : Texte annoté + dossier pédagogique par Marc Stéphan (agrégé de lettres modernes). Le livre est divisé en deux parties, avec des "arrêts sur lecture" (pauses analytiques) et explications linéaires d'extraits clés (ex. : la rencontre à Amiens, l'enterrement de Manon).</p>
+    <p>- <strong>Dossier éducatif détaillé</strong> (environ 80 pages) : </p>
+    <ul>
+        <li><strong>Introduction</strong> : "Pour entrer dans l'œuvre" (contexte historique : Louis XIV à Louis XV, Lumières ; ambiguïtés du roman).</li>
+        <li><strong>Fiches synthétiques</strong> (8 fiches) : Biographie de Prévost en 15 dates, contexte de l'œuvre, structure, thèmes, genres croisés, XVIIIe siècle, parcours BAC ("Personnages en marge, plaisirs du romanesque"), citations clés.</li>
+        <li><strong>Groupement de textes</strong> : Extraits d'œuvres liées au parcours (ex. : <em>Les Liaisons dangereuses</em> de Laclos, <em>Notre-Dame de Paris</em> de Hugo, <em>Le Comte de Monte-Cristo</em> de Dumas, <em>Tristan et Iseut</em> de Bédier), regroupés en thèmes (personnages hors normes, aventures palpitantes, passions transgressives). Avec questions d'analyse.</li>
+        <li><strong>Préparation au BAC</strong> : Questions sur l'œuvre entière, activités d'appropriation, prolongements artistiques/culturels (films, opéras), lectures cursives. Section "Vers l'oral du Bac" (sujets sur Hugo et Bédier). "Vers le Bac" : Explications linéaires, méthodes pour l'exposé/entretien, commentaire (sujets voie générale/techno), dissertation (ex. sur <em>Manon Lescaut</em>), questions de grammaire.</li>
+        <li><strong>Autres outils</strong> : Cahier photos (illustrations d'époque, portraits du XVIIIe), glossaire, "Fenêtres sur..." (recommandations de livres, films, sites, podcasts).</li>
+    </ul>
+    <p>- <strong>Objectif éducatif</strong> : Faciliter l'analyse pour le BAC (écrit/oral), avec focus sur le parcours. Les notes de bas de page expliquent vocabulaire, références historiques/littéraires. Idéal pour les lycéens : questions guidées, sujets types.</p>
+</body>
+</html>
+```
